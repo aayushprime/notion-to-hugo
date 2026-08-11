@@ -1,7 +1,7 @@
 import { UserConfig } from "./src/config"
 
 const userConfig: UserConfig = {
-    base_url: "https://notion-hugo.pages.dev",
+    base_url: "https://notion-to-hugo.trichotomy.workers.dev",
     mount: {
         manual: false,
         page_url: 'https://www.notion.so/aayushprime/Blogs-3027816166eb81fdb67ccce722cc13d7',
